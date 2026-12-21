@@ -13,7 +13,7 @@ window.BIRTHDAY_CONFIG = {
   pageTitle: "Happy Birthday ✨ A Little Universe for You",
 
   // --- BASIC DETAILS ---
-  friendName: "Maggie",          // Apni dost ka naam yahan likho (e.g., "Ananya")
+  friendName: "my best friend",          // Apni dost ka naam yahan likho (e.g., "Ananya")
   senderName: "Rohit Kumar",       // Apna naam yahan likho (e.g., "Aarav")
   birthdayLabel: "IT'S YOUR SPECIAL DAY",
 
